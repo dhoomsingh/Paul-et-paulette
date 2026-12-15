@@ -323,18 +323,17 @@ input:focus,select:focus,textarea:focus{background:#fff}
 </main><footer>Paul & Paulette · Application web gratuite</footer>
 <script>
 const PRODUCTS=[
-{name:"Poivron rouge farci aux légumes",desc:"Riz basmati et sauce coco",price:14,cat:"Plats"},
-{name:"Shakshuka aux crevettes",desc:"Épinards et fromage feta",price:15,cat:"Plats"},
-{name:"Poulet Tikka Massala",desc:"Avec riz basmati",price:17,cat:"Plats"},
-{name:"Poulet Shawarma",desc:"Boulgour, salade et yaourt grec",price:17,cat:"Plats"},
 {name:"Tofu au curry de champignons",desc:"Riz basmati · Végétarien / vegan",price:14,cat:"Plats"},
 {name:"Spaghetti sautés aux crevettes et légumes",desc:"Sauce teriyaki lime",price:15,cat:"Plats"},
+{name:"Poulet Tikka Massala",desc:"Avec riz basmati",price:17,cat:"Plats"},
+{name:"Poulet Shawarma",desc:"Boulgour, salade et yaourt grec",price:17,cat:"Plats"},
 {name:"Limonade maison",price:3.9,cat:"Boissons"},
 {name:"Red Fizz",price:4.5,cat:"Boissons"},
 {name:"Jus du jour",price:4,cat:"Boissons"},
 {name:"Jus de pomme / orange",price:3.9,cat:"Boissons"},
 {name:"Bière Pachamama blonde / ambrée",price:4.9,cat:"Boissons"},
 {name:"Thé glacé hibiscus / fleur de sureau",price:3.9,cat:"Boissons"},
+
 ];
 const cart={};
 try{const saved=JSON.parse(localStorage.getItem('pp-cart-v13')||'{}');Object.keys(saved).forEach(k=>{const i=Number(k),q=Number(saved[k]);if(Number.isInteger(i)&&PRODUCTS[i]&&Number.isInteger(q)&&q>0&&q<100)cart[i]=q})}catch(e){}
