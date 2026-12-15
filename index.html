@@ -210,10 +210,6 @@ img{max-width:100%}
 
 <section class="hours"><div class="wrap"><div class="head"><div class="eyebrow">Venez nous voir</div><h2>Horaires d’ouverture</h2></div><div class="hours-card"><div><strong>Lundi</strong><span>Fermé</span></div><div><strong>Mardi</strong><span>8h30 – 18h00</span></div><div><strong>Mercredi</strong><span>8h30 – 18h00</span></div><div><strong>Jeudi</strong><span>8h30 – 18h00</span></div><div><strong>Vendredi</strong><span>8h30 – 18h00</span></div><div><strong>Samedi</strong><span>8h30 – 18h00</span></div><div><strong>Dimanche</strong><span>Fermé</span></div></div></div></section>
 <section id="menu"><div class="wrap"><div class="head"><div class="eyebrow">Cette semaine · Sur place ou à emporter</div><h2>Menu de la semaine</h2><p>Nos plats maison, à savourer sur place ou à emporter.</p></div><div class="grid">
-<article class="dish"><div><h3>Aloo Gobi Pakora</h3><p>Riz basmati et chutney de menthe · Végétarien / vegan</p></div><div class="price">14€</div></article>
-<article class="dish"><div><h3>Shakshuka aux crevettes</h3><p>Épinards et fromage feta</p></div><div class="price">15€</div></article>
-<article class="dish"><div><h3>Poulet curry au lait de coco</h3><p>Avec riz basmati</p></div><div class="price">17€</div></article>
-<article class="dish"><div><h3>Poulet shawarma</h3><p>Avec boulgour, salade et yaourt grec</p></div><div class="price">17€</div></article>
 <article class="dish"><div><h3>Tofu au curry de champignons</h3><p>Avec riz basmati · Végétarien / vegan</p></div><div class="price">14€</div></article>
 <article class="dish"><div><h3>Spaghetti sautés aux crevettes et légumes</h3><p>Sauce teriyaki lime</p></div><div class="price">15€</div></article>
 <article class="dish"><div><h3>Poulet Tikka Massala</h3><p>Avec riz basmati</p></div><div class="price">17€</div></article>
@@ -221,10 +217,6 @@ img{max-width:100%}
 </div></div></section><section class="order-section" id="commande"><div class="wrap"><div class="head"><div class="eyebrow">À emporter</div><h2>Commandez en ligne</h2><p>Choisissez vos plats et boissons, puis venez récupérer votre commande au restaurant.</p></div><div class="order-box"><div class="order-note">🥡 PICK-UP UNIQUEMENT · PAS DE LIVRAISON<br><span style="font-weight:normal">💳 Paiement en ligne sécurisé · Retrait de 9h00 à 17h59</span></div>
 <form name="commande-a-emporter" method="POST" data-netlify="true" data-netlify-honeypot="bot-field" action="/?commande=envoyee"><input type="hidden" name="form-name" value="commande-a-emporter"><p hidden><label>Ne pas remplir : <input name="bot-field"></label></p><input type="hidden" name="Total de la commande" id="order-total-hidden" value="0,00 €"><input type="hidden" name="_subject" value="Nouvelle commande à emporter — Paul et Paulette">
 <h3>🍽️ Plats</h3><div class="order-items">
-<div class="order-item"><label>Aloo Gobi Pakora, riz basmati et chutney de menthe — 14 € (végétarien / vegan)</label><input name="Aloo Gobi Pakora" type="number" min="0" value="0"></div>
-<div class="order-item"><label>Shakshuka aux crevettes, épinards et feta — 15 €</label><input name="Shakshuka aux crevettes" type="number" min="0" value="0"></div>
-<div class="order-item"><label>Poulet curry au lait de coco, riz basmati — 17 €</label><input name="Poulet curry au lait de coco" type="number" min="0" value="0"></div>
-<div class="order-item"><label>Poulet shawarma, boulgour, salade et yaourt grec — 17 €</label><input name="Poulet shawarma" type="number" min="0" value="0"></div>
 <div class="order-item"><label>Tofu au curry de champignons, riz basmati — 14 € (végétarien / vegan)</label><input name="Tofu au curry de champignons" type="number" min="0" value="0"></div>
 <div class="order-item"><label>Spaghetti sautés aux crevettes et légumes, sauce teriyaki lime — 15 €</label><input name="Spaghetti sautés aux crevettes et légumes" type="number" min="0" value="0"></div>
 <div class="order-item"><label>Poulet Tikka Massala, riz basmati — 17 €</label><input name="Poulet Tikka Massala" type="number" min="0" value="0"></div>
@@ -250,7 +242,7 @@ function updateTotal(){
  total.textContent=sum.toFixed(2).replace('.',',')+' €';
  const hidden=document.getElementById('order-total-hidden');if(hidden)hidden.value=total.textContent;
 }
-const prices={"Dhal de mungo":14,"Gratin de thon":15,"Poulet curry au lait de coco":17,"Poulet shawarma":17,"Aloo Gobi Pakora":14,"Shakshuka aux crevettes":15,"Tofu au curry de champignons":14,"Spaghetti sautés aux crevettes et légumes":15,"Poulet Tikka Massala":17,"Poulet Shawarma":17,"Limonade Maison":3.9,"Red Fizz":4.5,"Jus de Pomme / Orange":3.9,"Bières Pachamama":4.9,"Thé Glacé":3.9};
+const prices={"Tofu au curry de champignons":14,"Spaghetti sautés aux crevettes et légumes":15,"Poulet Tikka Massala":17,"Poulet Shawarma":17,"Limonade Maison":3.9,"Red Fizz":4.5,"Jus de Pomme / Orange":3.9,"Bières Pachamama":4.9,"Thé Glacé":3.9};
 form.querySelectorAll('input[type="number"]').forEach(function(input){
  const name=input.name;
  if(prices[name]!==undefined)input.dataset.price=prices[name];
