@@ -250,7 +250,7 @@ function updateTotal(){
  total.textContent=sum.toFixed(2).replace('.',',')+' €';
  const hidden=document.getElementById('order-total-hidden');if(hidden)hidden.value=total.textContent;
 }
-const prices={"Dhal de mungo":14,"Gratin de thon":15,"Poulet curry au lait de coco":17,"Poulet shawarma":17,"Limonade Maison":3.9,"Red Fizz":4.5,"Jus de Pomme / Orange":3.9,"Bières Pachamama":4.9,"Thé Glacé":3.9};
+const prices={"Dhal de mungo":14,"Gratin de thon":15,"Poulet curry au lait de coco":17,"Poulet shawarma":17,"Aloo Gobi Pakora":14,"Shakshuka aux crevettes":15,"Tofu au curry de champignons":14,"Spaghetti sautés aux crevettes et légumes":15,"Poulet Tikka Massala":17,"Poulet Shawarma":17,"Limonade Maison":3.9,"Red Fizz":4.5,"Jus de Pomme / Orange":3.9,"Bières Pachamama":4.9,"Thé Glacé":3.9};
 form.querySelectorAll('input[type="number"]').forEach(function(input){
  const name=input.name;
  if(prices[name]!==undefined)input.dataset.price=prices[name];
